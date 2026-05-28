@@ -35,9 +35,6 @@ Sales peak sharply in November and December and trough in February, with consist
 2. Open in Microsoft Excel (desktop — slicers require the desktop app)
 3. Click any slicer button (Region, Category, Year) to filter the entire dashboard
 4. Use the "clear filter" icon on each slicer to reset
-
-![Filtered View](images/dashboard-filtered.png)
-
 ## Tools and techniques
 
 - **Power Query** — imported and cleaned the raw CSV, resolved a locale-based date parsing issue (US vs. local date formats), and added derived columns (Profit Margin, Shipping Days). All transformations are reproducible: drop in a new CSV and the cleaning re-runs automatically.
